@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Manan Vijay</h1>
 
 <h3 align="center">
-Full-Stack Developer • ECE Undergraduate • Problem Solver • Entrepreneur
+Full-Stack Developer • ECE Undergraduate • Problem Solver
 </h3>
 
 <p align="center">
